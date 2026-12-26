@@ -1,0 +1,8 @@
+# Nmap 7.99 scan initiated Sat Dec 26 14:11:44 2026 as: /data/data/com.termux/files/usr/bin/nmap -sT -p 8080 -oN Evidence/nmap.txt 127.0.0.1
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.00100s latency).
+
+PORT     STATE SERVICE
+8080/tcp open  http-proxy
+
+# Nmap done at Sat Dec 26 14:11:44 2026 -- 1 IP address (1 host up) scanned in 0.17 seconds
